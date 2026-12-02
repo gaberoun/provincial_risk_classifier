@@ -3,17 +3,17 @@ Scores for each fold: [0.76923077 0.7534965  0.76882662 0.78458844 0.7530648 ]
 Average accuracy: 0.7658414265244389
 
 Grid search results
-Best Hyperparameters: {'classifier__criterion': 'entropy', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 1, 'classifier__min_samples_split': 2}
-Best CV Score: 0.7732
+Best Hyperparameters: {'classifier__criterion': 'entropy', 'classifier__max_depth': 7, 'classifier__min_samples_leaf': 1, 'classifier__min_samples_split': 5}
+Best CV Score: 0.7025
 
 Test results
-Test Set Accuracy: 0.7927
+Test Set Accuracy: 0.7127
               precision    recall  f1-score   support
 
-           1       0.85      0.86      0.85       616
-           2       0.70      0.69      0.70       242
-           3       0.76      0.74      0.75       367
+           1       0.74      0.88      0.80       616
+           2       0.56      0.50      0.53       242
+           3       0.77      0.58      0.66       367
 
-    accuracy                           0.79      1225
-   macro avg       0.77      0.77      0.77      1225
-weighted avg       0.79      0.79      0.79      1225
+    accuracy                           0.71      1225
+   macro avg       0.69      0.65      0.66      1225
+weighted avg       0.71      0.71      0.70      1225
