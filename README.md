@@ -1,9 +1,20 @@
 # Provincial Risk Classifier
 The project aims to classify provinces that are likely exposed and vulnerable to floods using biweekly insights on flood events. 
 
+
 ## Dataset source
 **PH flood events (2024-2026)**
 https://data.humdata.org/dataset/fao-eve-global-flood-monitoring-system/resource/834230fc-d1ee-4bfe-93a7-3da0e9453384
+
+**Annual GDP**
+https://psa.gov.ph/statistics/ppa/tables
+
+**Annual LDRRMF**
+https://blgf.gov.ph/lgu-timeseries-data/
+
+**Population**
+https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president
+
 
 ## Environment setup
 ### Prerequisites
@@ -25,6 +36,7 @@ Git | https://git-scm.com/install/
   pip install -U scikit-learn pandas matplotlib jupyterlab seaborn mlxtend
   ```
 
+
 ## Training and Evaluation Replication
 - **Notebook**
 1. Navigate to notebooks/dt_model.ipynb
@@ -36,6 +48,7 @@ Git | https://git-scm.com/install/
   cd models
   python dt_model.py
   ```
+
 
 ## Expected Results
 | --- | Precision | Recall | F1-Score | Support |
