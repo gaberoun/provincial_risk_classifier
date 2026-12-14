@@ -51,11 +51,9 @@ Git | https://git-scm.com/install/
 
 
 ## Expected Results
-| --- | Precision | Recall | F1-Score | Support |
+**F1-scores**
+| --- | dt_model | dt_model_add | rf_model | rf_model_add |
 | --- | --- | --- | --- | --- |
-| 1 | 0.74 | 0.88 | 0.80 | 616 |
-| 2 | 0.58 | 0.50 | 0.53 | 242 |
-| 3 | 0.77 | 0.58 | 0.66 | 367 |
-| Accuracy | --- | --- | 0.71 | 1225 |
-| Macro Avg | 0.69 | 0.65 | 0.66 | 1225 |
-| Weighted Avg | 0.71 | 0.71 | 0.70 | 1225 |
+| 1 | 0.80| 0.76 | 0.88 | 1.00 |
+| 2 | 0.53 | 0.48 | 0.71 | 1.00 |
+| 3 | 0.66 | 0.48 | 0.78 | 1.00 |
